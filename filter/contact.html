@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+        body {
+            background: #f5f6fa;
+            font-family: Arial, sans-serif;
+        }
+
+        .contact-section {
+            padding: 60px 20px;
+        }
+
+        .contact-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .contact-title h1 {
+            font-weight: 700;
+            color: #222;
+        }
+
+        .contact-title p {
+            color: #777;
+        }
+
+        .contact-box {
+            background: white;
+            border-radius: 15px;
+            padding: 35px;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+        }
+
+        .contact-info {
+            background: #212529;
+            color: white;
+            border-radius: 15px;
+            padding: 35px;
+            height: 100%;
+        }
+
+        .contact-info h3 {
+            margin-bottom: 25px;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        .info-item i {
+            width: 45px;
+            height: 45px;
+            background: #0d6efd;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .form-control {
+            padding: 12px 15px;
+            border-radius: 8px;
+        }
+
+        textarea {
+            resize: none;
+        }
+
+        .btn-send {
+            background: #0d6efd;
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .btn-send:hover {
+            background: #084298;
+            transform: translateY(-2px);
+        }
+        /* Social Buttons */
+
+.social-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.social-btn {
+    flex: 1;
+    text-decoration: none;
+    color: white;
+    padding: 12px 15px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.social-btn i {
+    margin-right: 8px;
+}
+
+.whatsapp {
+    background: #25D366;
+}
+
+.facebook {
+    background: #1877F2;
+}
+
+.social-btn:hover {
+    color: white;
+    transform: translateY(-3px);
+    opacity: 0.9;
+}
+
+
+/* Mobile */
+
+@media (max-width: 576px) {
+
+    .social-buttons {
+        flex-direction: column;
+    }
+
+}
+    </style>
+</head>
+
+<body>
+
+    <section class="contact-section">
+
+        <div class="container">
+
+            <!-- Title -->
+            <div class="contact-title">
+                <h1>Contact Us</h1>
+                <p>Have any questions? Feel free to contact us.</p>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Contact Information -->
+                 <!-- Contact Information -->
+<div class="col-lg-5">
+
+    <div class="contact-info">
+
+        <h3>Get In Touch</h3>
+
+        <p>
+            We are happy to hear from you.
+            Send us your message and we will get back to you
+            as soon as possible.
+        </p>
+
+        <div class="info-item">
+            <i class="fa-solid fa-location-dot"></i>
+
+            <div>
+                <strong>Address</strong>
+                <br>
+                <span>Egypt, Sharkia</span>
+            </div>
+        </div>
+
+        <div class="info-item">
+            <i class="fa-solid fa-phone"></i>
+
+            <div>
+                <strong>Phone</strong>
+                <br>
+                <span>+20 111 791 3785</span>
+            </div>
+        </div>
+
+        <div class="info-item">
+            <i class="fa-solid fa-envelope"></i>
+
+            <div>
+                <strong>Email</strong>
+                <br>
+                <span>info@example.com</span>
+            </div>
+        </div>
+
+
+        <!-- Social Buttons -->
+        <div class="social-buttons">
+
+            <!-- WhatsApp -->
+            <a href="https://wa.me/201117913785"
+               target="_blank"
+               class="social-btn whatsapp">
+
+                <i class="fa-brands fa-whatsapp"></i>
+                WhatsApp
+
+            </a>
+
+
+            <!-- Facebook -->
+            <a href="https://www.facebook.com/"
+               target="_blank"
+               class="social-btn facebook">
+
+                <i class="fa-brands fa-facebook-f"></i>
+                Facebook
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+</body>
+
+</html>

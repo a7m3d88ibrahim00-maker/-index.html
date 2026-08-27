@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Fashion Store</title>
+
+<link rel="stylesheet" href="store.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!--================ NAVBAR ================-->
+
+<nav>
+<i class="fa-solid fa-moon" id="dark-mode"></i>
+
+<div class="logo">
+EL-BATEL<span>Store</span>
+</div>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="#">Offers</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+<div class="icons">
+
+    <i class="fa-solid fa-magnifying-glass"></i>
+
+<a href="cart.html" class="cart-icon">
+
+    <i class="fa-solid fa-cart-shopping"></i>
+
+    <span id="cart-count">0</span>
+
+</a>
+
+    <i class="fa-regular fa-user"></i>
+
+</div>
+
+</nav>
+<section class="slider">
+
+<div class="slide active">
+<img src="logo_banner.png" alt="">
+</div>
+
+<div class="slide">
+    <h1>New Fashion Collection</h1>
+    <p>Latest Trends 2026</p>
+    <button>Explore</button>
+</div>
+
+<div class="slide">
+    <h1>Premium Shoes</h1>
+    <p>Quality You Can Trust</p>
+    <button>Buy Now</button>
+</div>
+
+</section>
+
+
+<!----------------بحث-->
+<div class="search-box">
+
+    <input type="text" id="search" placeholder="Search Products...">
+
+</div>
+
+<!--================ PRODUCTS ================-->
+
+<section class="products">
+
+<h2>Featured Products</h2>
+
+<div class="product-container">
+
+<!-- Product 1 -->
+
+<div class="product-card">
+
+<img src="images (4).jpg" width="200px">
+
+<h3>غسيل تكييف</h3>
+
+<p class="price">$350</p>
+
+<button
+class="add-cart"
+data-name="غسيل تكييف"
+data-price="$350"
+data-image="images/product1.jpg">
+Add To Cart
+</button>
+<button class="fav">
+
+❤️
+
+</button>
+</div>
+
+<!-- Product 2 -->
+
+<div class="product-card">
+
+<img src="images (5).jpg">
+
+<h3>شحن فريون </h3>
+
+<p class="price">$600</p>
+
+<button
+class="add-cart"
+data-name="شحن فريون"
+data-price="$600"
+data-image="images/product2.jpg">
+Add To Cart
+</button>
+<button class="fav">
+
+❤️
+
+</button>
+</div>
+
+<!-- Product 3 -->
+
+<div class="product-card">
+
+<img src="images (6).jpg">
+
+<h3>تركيب تكييف</h3>
+
+<p class="price">$500</p>
+
+<button
+class="add-cart"
+data-name="تركيب تكييف"
+data-price="$500"
+data-image="images/product1.jpg">
+Add To Cart
+</button>
+<button class="fav">
+
+❤️
+
+</button>
+</div>
+
+
+<!-- Product 4 -->
+
+<div class="product-card">
+
+<img src="images (7).jpg">
+
+<h3>تركيب فلتر</h3>
+
+<p class="price">$200</p>
+
+<button
+class="add-cart"
+data-name="تركيب فلتر "
+data-price="$200"
+data-image="images/product2.jpg">
+Add To Cart
+</button>
+<button class="fav">
+
+❤️
+
+</button>
+</div>
+
+</div>
+
+</section>
+
+<!--================ PRODUCTS ================-->
+
+<section class="products">
+
+
+
+<div class="product-container">
+
+<!-- Product 1 -->
+
+<div class="product-card">
+
+<img src="shopping.avif" width="200px">
+
+<h3>فلتر تانك 7 مراحل</h3>
+
+<p class="price">$4999</p>
+
+<button
+class="add-cart"
+data-name="فلتر تانك7 مراحل"
+data-price="$4999"
+data-image="images/product1.jpg">
+Add To Cart
+</button>
+<button class="fav">
+
+❤️
+
+</button>
+</div>
+
+<!-- Product 2 -->
+
+<div class="product-card">
+
+<img src="shopping.webp">
+
+<h3>فلتر تايواني 5 مراحل</h3>
+
+<p class="price">$1450</p>
+
+<button
+class="add-cart"
+data-name="فلتر تايواني5 مراحل"
+data-price="$1450"
+data-image="images/product2.jpg">
+Add To Cart
+</button>
+<button class="fav">
+
+❤️
+
+</button>
+</div>
+
+<!-- Product 3 -->
+
+<div class="product-card">
+
+<img src="download.webp">
+
+<h3>فلتر تايواني 3 مراحل</h3>
+
+<p class="price">$900</p>
+
+<button
+class="add-cart"
+data-name="فلتر تايوتني 3 مراحل"
+data-price="$900"
+data-image="images/product1.jpg">
+Add To Cart
+</button>
+<button class="fav">
+
+❤️
+
+</button>
+</div>
+
+
+<!-- Product 4 -->
+
+<div class="product-card">
+
+<img src="download (1).webp">
+
+<h3>فلتر تايواني 7 مراجل</h3>
+
+<p class="price">$5600</p>
+
+<button
+class="add-cart"
+data-name="فلتر تايواني 7 مراحل"
+data-price="$5600"
+data-image="images/product2.jpg">
+Add To Cart
+</button>
+<button class="fav">
+
+❤️
+
+</button>
+</div>
+
+</div>
+
+</section>
+
+<!--================ PRODUCTS ================-->
+
+<section class="products">
+
+
+
+<div class="product-container">
+
+<!-- Product 1 -->
+
+<div class="product-card">
+
+<img src="images.jpg">
+
+<h3>شمع فلتر 7 مراحل تايواني </h3>
+
+<p class="price">$599</p>
+
+<button
+class="add-cart"
+data-name="شمع فلتر 7 مراحل تايواني"
+data-price="$599"
+data-image="images/product1.jpg">
+Add To Cart
+</button>
+<button class="fav">
+
+❤️
+
+</button>
+</div>
+
+<!-- Product 2 -->
+
+<div class="product-card">
+
+<img src="download (2).webp">
+
+<h3>شمع فلتر 5 مراحل تايواني</h3>
+
+<p class="price">$399</p>
+
+<button
+class="add-cart"
+data-name="شمع فلتر 5مراحل تايواني"
+data-price="$399"
+data-image="images/product2.jpg">
+Add To Cart
+</button>
+<button class="fav">
+
+❤️
+
+</button>
+</div>
+
+<!-- Product 3 -->
+
+<div class="product-card">
+
+<img src="images (1).jpg">
+
+<h3>شمع فلتر 3 مراحل تايواني </h3>
+
+<p class="price">$199</p>
+
+<button
+class="add-cart"
+data-name="شمع فلت 3 مراحل تايواني"
+data-price="$199"
+data-image="images/product1.jpg">
+Add To Cart
+</button>
+<button class="fav">
+
+❤️
+
+</button>
+</div>
+
+
+<!-- Product 4 -->
+
+<div class="product-card">
+
+<img src="images (2).jpg">
+
+<h3>جهاز تكييف 5 حصان من شركه كارير</h3>
+
+<p class="price">$35900</p>
+
+<button
+class="add-cart"
+data-name="جهاز تكييف 5 حصان من شركه كارير"
+data-price="$35900"
+data-image="images/product2.jpg">
+Add To Cart
+</button>
+<button class="fav">
+
+❤️
+
+</button>
+</div>
+
+</div>
+
+</section>
+
+<section class="products">
+
+
+
+<div class="product-container">
+
+<!-- Product 1 -->
+
+<div class="product-card">
+
+<img src="images (3).jpg">
+
+<h3>جهاز تكييف صحراوي </h3>
+
+<p class="price">$8599</p>
+
+<button
+class="add-cart"
+data-name="جهاز تكييف صحراوي"
+data-price="$8599"
+data-image="images/product1.jpg">
+Add To Cart
+</button>
+<button class="fav">
+
+❤️
+
+</button>
+</div>
+
+<!-- Product 2 -->
+
+<div class="product-card">
+
+<img src="download (3).webp">
+
+<h3>مبرد مياه فريش </h3>
+
+<p class="price">$4499</p>
+
+<button
+class="add-cart"
+data-name="مبرد مياه فريش"
+data-price="$4499"
+data-image="images/product2.jpg">
+Add To Cart
+</button>
+<button class="fav">
+
+❤️
+
+</button>
+</div>
+
+<!-- Product 3 -->
+
+<div class="product-card">
+
+<img src="whatsapp_image_2025-12-17_at_1.07.38_pm.jpeg">
+
+<h3>مبرد مياه من فريش صغير الحجم </h3>
+
+<p class="price">$2500</p>
+
+<button
+class="add-cart"
+data-name="مبرد مياه فريش"
+data-price="$2500"
+data-image="images/product1.jpg">
+Add To Cart
+</button>
+<button class="fav">
+
+❤️
+
+</button>
+</div>
+
+
+<!-- Product 4 -->
+
+<div class="product-card">
+
+<img src="shopping (1).webp">
+
+<h3>مروحه عمود فريش</h3>
+
+<p class="price">$1999</p>
+
+<button
+class="add-cart"
+data-name="مروحه عمود فريش"
+data-price="$1999"
+data-image="images/product2.jpg">
+Add To Cart
+</button>
+<button class="fav">
+
+❤️
+
+</button>
+</div>
+
+</div>
+
+</section>
+<!--================ FOOTER ================-->
+
+<footer>
+
+<p>
+© 2026 El-Batel Store | All Rights Reserved
+</p>
+
+</footer>
+
+<script>
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+const buttons = document.querySelectorAll(".add-cart");
+
+buttons.forEach(button=>{
+
+button.onclick=()=>{
+
+const product={
+
+name:button.dataset.name,
+
+price:button.dataset.price,
+
+image:button.dataset.image
+
+};
+
+cart.push(product);
+
+localStorage.setItem("cart",JSON.stringify(cart));
+
+document.getElementById("cart-count").innerHTML=cart.length;
+
+alert("Added To Cart ✔");
+
+}
+
+});
+
+document.getElementById("cart-count").innerHTML=cart.length;
+
+/*================ Search =================*/
+
+const search = document.getElementById("search");
+
+search.addEventListener("keyup",()=>{
+
+    let value = search.value.toLowerCase();
+
+    document.querySelectorAll(".product-card").forEach(card=>{
+
+        let title = card.querySelector("h3").innerText.toLowerCase();
+
+        if(title.includes(value)){
+
+            card.style.display="block";
+
+        }else{
+
+            card.style.display="none";
+
+        }
+
+    });
+
+});
+
+/*================ Dark Mode =================*/
+
+const dark = document.getElementById("dark-mode");
+
+dark.onclick = ()=>{
+
+    document.body.classList.toggle("dark");
+
+}
+
+/*================ Back To Top =================*/
+
+const topBtn = document.getElementById("topBtn");
+
+window.onscroll=()=>{
+
+    if(scrollY>300){
+
+        topBtn.style.display="block";
+
+    }else{
+
+        topBtn.style.display="none";
+
+    }
+
+}
+
+topBtn.onclick=()=>{
+
+    window.scrollTo({
+
+        top:0,
+
+        behavior:"smooth"
+
+    });
+
+}
+/*========== Slider ==========*/
+
+let slides=document.querySelectorAll(".slide");
+
+let index=0;
+
+
+setInterval(()=>{
+
+slides[index].classList.remove("active");
+
+
+index++;
+
+
+if(index>=slides.length){
+
+index=0;
+
+}
+
+
+slides[index].classList.add("active");
+
+
+},3000);
+/*========== Favorite ==========*/
+
+let favButtons=document.querySelectorAll(".fav");
+
+
+favButtons.forEach(btn=>{
+
+
+btn.onclick=()=>{
+
+
+btn.classList.toggle("active");
+
+
+btn.innerHTML="❤️";
+
+
+}
+
+
+});
+function filterProduct(category){
+
+let products=document.querySelectorAll(".product-card");
+
+
+products.forEach(product=>{
+
+
+if(category=="all"){
+
+product.style.display="block";
+
+}
+
+else if(product.classList.contains(category)){
+
+product.style.display="block";
+
+}
+
+else{
+
+product.style.display="none";
+
+}
+
+
+});
+
+
+}
+</script>
+<button id="topBtn">
+    ↑
+</button>
+</body>
+</html>

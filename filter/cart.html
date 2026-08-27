@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shopping Cart</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f8ff;
+            color: #1e293b;
+        }
+
+        /* =========================
+           Cart Container
+        ========================= */
+
+        .cart-container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 50px auto;
+        }
+
+
+        /* =========================
+           Header
+        ========================= */
+
+        .cart-header {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .cart-header h1 {
+            color: #0d6efd;
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .cart-subtitle {
+            color: #64748b;
+            font-size: 16px;
+        }
+
+
+        /* =========================
+           Back Button
+        ========================= */
+
+        .back-store {
+            display: inline-block;
+
+            margin-bottom: 25px;
+
+            padding: 10px 20px;
+
+            background: white;
+
+            color: #0d6efd;
+
+            text-decoration: none;
+
+            border: 1px solid #0d6efd;
+
+            border-radius: 8px;
+
+            font-weight: 600;
+
+            transition: 0.3s;
+        }
+
+        .back-store:hover {
+            background: #0d6efd;
+            color: white;
+        }
+
+
+        /* =========================
+           Table
+        ========================= */
+
+        .table-container {
+            background: white;
+
+            border-radius: 15px;
+
+            overflow: hidden;
+
+            border: 1px solid #dbeafe;
+
+            box-shadow:
+                0 8px 30px rgba(13, 110, 253, 0.10);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+
+        /* Table Header */
+
+        thead {
+            background: #0d6efd;
+            color: white;
+        }
+
+        th {
+            padding: 18px;
+            font-size: 16px;
+        }
+
+        td {
+            padding: 18px;
+
+            text-align: center;
+
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+
+        /* Row Hover */
+
+        tbody tr {
+            transition: 0.3s;
+        }
+
+        tbody tr:hover {
+            background: #f0f7ff;
+        }
+
+
+        /* =========================
+           Product Image
+        ========================= */
+
+        td img {
+            width: 80px;
+            height: 80px;
+
+            object-fit: cover;
+
+            border-radius: 10px;
+
+            border: 2px solid #dbeafe;
+        }
+
+
+        /* =========================
+           Delete Button
+        ========================= */
+
+        .delete-btn {
+            border: none;
+
+            background: #0d6efd;
+
+            color: white;
+
+            padding: 9px 18px;
+
+            border-radius: 7px;
+
+            cursor: pointer;
+
+            font-weight: 600;
+
+            transition: 0.3s;
+        }
+
+        .delete-btn:hover {
+            background: #0b5ed7;
+
+            transform: translateY(-2px);
+
+            box-shadow:
+                0 5px 12px rgba(13, 110, 253, 0.25);
+        }
+
+
+        /* =========================
+           Cart Footer
+        ========================= */
+
+        .cart-footer {
+            margin-top: 25px;
+
+            background: white;
+
+            padding: 22px 25px;
+
+            border-radius: 12px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            border: 1px solid #dbeafe;
+
+            box-shadow:
+                0 8px 25px rgba(13, 110, 253, 0.08);
+        }
+
+
+        /* =========================
+           Total
+        ========================= */
+
+        .total {
+            font-size: 22px;
+
+            font-weight: bold;
+
+            color: #1e293b;
+        }
+
+        #totalPrice {
+            color: #0d6efd;
+        }
+
+
+        /* =========================
+           Buy Button
+        ========================= */
+
+        .buy-btn {
+            border: none;
+
+            background: #0d6efd;
+
+            color: white;
+
+            padding: 13px 30px;
+
+            border-radius: 8px;
+
+            font-size: 17px;
+
+            font-weight: bold;
+
+            cursor: pointer;
+
+            transition: 0.3s;
+        }
+
+        .buy-btn:hover {
+            background: #0b5ed7;
+
+            transform: translateY(-3px);
+
+            box-shadow:
+                0 6px 15px rgba(13, 110, 253, 0.25);
+        }
+
+
+        /* =========================
+           Empty Cart
+        ========================= */
+
+        .empty-cart {
+            padding: 50px;
+
+            text-align: center;
+
+            color: #64748b;
+
+            font-size: 18px;
+        }
+
+
+        /* =========================
+           Mobile
+        ========================= */
+
+        @media (max-width: 700px) {
+
+            .cart-container {
+                width: 95%;
+                margin: 25px auto;
+            }
+
+            .cart-header h1 {
+                font-size: 30px;
+            }
+
+            .table-container {
+                overflow-x: auto;
+            }
+
+            table {
+                min-width: 650px;
+            }
+
+            .cart-footer {
+                flex-direction: column;
+
+                gap: 20px;
+            }
+
+            .total {
+                font-size: 20px;
+            }
+
+            .buy-btn {
+                width: 100%;
+            }
+
+            .back-store {
+                width: 100%;
+
+                text-align: center;
+            }
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+    <div class="cart-container">
+
+        <!-- Back To Store -->
+
+        <a href="filter.html" class="back-store">
+            ← Back To Store
+        </a>
+
+
+        <!-- Header -->
+
+        <div class="cart-header">
+
+            <h1>Shopping Cart</h1>
+
+            <p class="cart-subtitle">
+                Review your products before buying
+            </p>
+
+        </div>
+
+
+        <!-- Cart Table -->
+
+        <div class="table-container">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Image</th>
+
+                        <th>Product Name</th>
+
+                        <th>Price</th>
+
+                        <th>Delete</th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody id="cartBody">
+
+                    <!-- Products appear here -->
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+
+        <!-- Cart Footer -->
+
+        <div class="cart-footer">
+
+            <div class="total">
+
+                Total:
+
+                <span id="totalPrice">
+                    $0
+                </span>
+
+            </div>
+
+
+            <button
+                class="buy-btn"
+                onclick="buyProducts()">
+
+                🛒 Buying / شراء
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="js_cart.js"></script>
+
+</body>
+
+</html>
